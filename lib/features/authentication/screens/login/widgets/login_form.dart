@@ -3,7 +3,6 @@ import 'package:gumballzshop/utils/constants/text_strings.dart';
 import 'package:iconsax/iconsax.dart';
 
 import '../../../../../utils/constants/sizes.dart';
-import '../../../../../utils/helpers/helper_functions.dart';
 
 class GLoginForm extends StatelessWidget {
   const GLoginForm({super.key});
@@ -11,8 +10,6 @@ class GLoginForm extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // Đã thêm lại định nghĩa biến dark để tránh lỗi compile tại phần Divider
-    final dark = GHelperFunctions.isDarkMode(context);
-
     return Form(
       child: Padding(
         padding: const EdgeInsets.symmetric(vertical: GSizes.spaceBtwSections),
