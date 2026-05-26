@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:gumballzshop/features/authentication/controllers/onboarding/onboarding_controller.dart';
 
 import '../../../../../utils/constants/sizes.dart';
 import '../../../../../utils/device/device_ultility.dart';
@@ -11,7 +12,7 @@ class OnBoardingSkip extends StatelessWidget {
     return Positioned(
       top: GDeviceUtils.getAppBarHeight(),
       right: GSizes.defaultSpace,
-      child: TextButton(onPressed: () {}, child: const Text('Skip')),
+      child: TextButton(onPressed: () => OnBoardingController.instance.skipPage(), child: const Text('Skip')),
     );
   }
 }

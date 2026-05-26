@@ -1,23 +1,28 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:gumballzshop/features/authentication/screens/onboarding/widgets/onboarding_dot_navigation.dart';
+import 'package:gumballzshop/features/authentication/screens/onboarding/widgets/onboarding_next_button.dart';
 import 'package:gumballzshop/features/authentication/screens/onboarding/widgets/onboarding_page.dart';
 import 'package:gumballzshop/features/authentication/screens/onboarding/widgets/onboarding_skip.dart';
-import 'package:gumballzshop/utils/constants/colors.dart';
 import 'package:gumballzshop/utils/constants/image_strings.dart';
-import 'package:gumballzshop/utils/constants/sizes.dart';
 import 'package:gumballzshop/utils/constants/text_strings.dart';
-import 'package:gumballzshop/utils/device/device_ultility.dart';
-import 'package:smooth_page_indicator/smooth_page_indicator.dart';
+import 'package:gumballzshop/features/authentication/controllers/onboarding/onboarding_controller.dart';
 
 class OnBoardingScreen extends StatelessWidget {
   const OnBoardingScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
+
+    final controller = Get.put(OnBoardingController());
+
     return Scaffold(
       body: Stack(
         children: [
           /// --- Màn hình cuộn ngang (Horizontal Scrollable Pages)
           PageView(
+            controller: controller.pageController,
+            onPageChanged: controller.updatePageIndicator,
             children: const [
               OnBoardingPage(
                 image: GImages.onBoardingImage1,
@@ -40,15 +45,9 @@ class OnBoardingScreen extends StatelessWidget {
           // Bạn có thể tiếp tục thêm Nút Skip, Chấm tròn chọn trang ở dưới này bên trong Stack...
           const OnBoardingSkip(),
 
-          Positioned(
-            bottom: GDeviceUtils.getBottomNavigationBarHeight() + 25,
-            left: GSizes.defaultSpace,
-            child: SmoothPageIndicator(
-              controller: PageController(),
-              count: 3,
-              effect: const ExpandingDotsEffect(activeDotColor: GColors.dark, dotHeight: 6),
-            ),
-          ),
+          const OnBoardingDotNavigation(),
+          
+          const OnBoardingNextButton(),
 
         ],
       ),
