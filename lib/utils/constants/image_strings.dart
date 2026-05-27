@@ -10,8 +10,8 @@ class GImages {
   static const String facebook = "assets/logos/facebook-icon.png";
 
   // -- OnBoarding Images
-  static const String onBoardingImage1 = "assets/images/on_boarding_images/scooter.gif";
-  static const String onBoardingImage2 = "assets/images/on_boarding_images/online-supermarket.gif";
-  static const String onBoardingImage3 = "";
+  static const String onBoardingImage1 = "assets/images/on_boarding_images/selective.gif";
+  static const String onBoardingImage2 = "assets/images/on_boarding_images/tap-to-pay.gif";
+  static const String onBoardingImage3 = "assets/images/on_boarding_images/scooter.gif";
 
 }
