@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:gumballzshop/features/authentication/screens/signup/signup.dart';
 import 'package:gumballzshop/utils/constants/text_strings.dart';
 import 'package:iconsax/iconsax.dart';
+import 'package:get/get.dart';
 
+import '../../../../../navigation_menu.dart';
 import '../../../../../utils/constants/sizes.dart';
+import '../../password_configuration/forget_password.dart';
 
 class GLoginForm extends StatelessWidget {
   const GLoginForm({super.key});
@@ -49,7 +53,7 @@ class GLoginForm extends StatelessWidget {
 
                 /// Forgot Password
                 TextButton(
-                  onPressed: () {},
+                  onPressed: () => Get.to(() => const ForgetPassword()),
                   child: const Text(GTexts.forgetPassword),
                 ),
               ],
@@ -60,7 +64,7 @@ class GLoginForm extends StatelessWidget {
             SizedBox(
               width: double.infinity,
               child: ElevatedButton(
-                onPressed: () {},
+                onPressed: () => Get.to(() => const NavigationMenu()),
                 child: const Text(GTexts.signIn),
               ),
             ),
@@ -70,7 +74,7 @@ class GLoginForm extends StatelessWidget {
             SizedBox(
               width: double.infinity,
               child: OutlinedButton(
-                onPressed: () {},
+                onPressed: () => Get.to(() => const SignupScreen()),
                 child: const Text(GTexts.createAccount),
               ),
             ),

@@ -18,7 +18,7 @@ class GLoginHeader extends StatelessWidget {
       children: [
         Image(
           height: 150,
-          image: AssetImage(dark ? GImages.lightAppLogo : GImages.darkAppLogo),
+          image: AssetImage(dark ? GImages.titleAppLogo : GImages.titleAppLogo),
         ), // Image
         Text(GTexts.loginTitle, style: Theme.of(context).textTheme.headlineMedium),
         const SizedBox(height: GSizes.sm),
