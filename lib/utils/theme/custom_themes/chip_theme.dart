@@ -1,22 +1,25 @@
 import 'package:flutter/material.dart';
 
+import '../../constants/colors.dart';
+
 class GChipTheme {
   GChipTheme._();
 
+  /// --- Cấu hình Chip Theme cho chế độ Sáng (Light Mode)
   static ChipThemeData lightChipTheme = ChipThemeData(
-    disabledColor: Colors.grey.withValues(alpha: 0.4),
-    labelStyle: const TextStyle(color: Colors.black),
-    selectedColor: Colors.blue,
+    disabledColor: GColors.grey.withValues(alpha: 0.4),
+    labelStyle: const TextStyle(color: GColors.black),
+    selectedColor: GColors.primaryColor,
     padding: const EdgeInsets.symmetric(horizontal: 12.0, vertical: 12),
-    checkmarkColor: Colors.white,
-  );
+    checkmarkColor: GColors.white,
+  ); // ChipThemeData
 
-
-  static ChipThemeData darkChipTheme = ChipThemeData(
-    disabledColor: Colors.grey,
-    labelStyle: TextStyle(color: Colors.white),
-    selectedColor: Colors.blue,
+  /// --- Cấu hình Chip Theme cho chế độ Tối (Dark Mode)
+  static ChipThemeData darkChipTheme = const ChipThemeData(
+    disabledColor: GColors.darkerGrey,
+    labelStyle: TextStyle(color: GColors.white),
+    selectedColor: GColors.primaryColor,
     padding: EdgeInsets.symmetric(horizontal: 12.0, vertical: 12),
-    checkmarkColor: Colors.white,
-  );
+    checkmarkColor: GColors.white,
+  ); // ChipThemeData
 }

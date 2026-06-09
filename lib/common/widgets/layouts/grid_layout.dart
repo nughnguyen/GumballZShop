@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 
 import '../../../../utils/constants/sizes.dart';
 
-class TGridLayout extends StatelessWidget {
-  const TGridLayout({
+class GGridLayout extends StatelessWidget {
+  const GGridLayout({
     super.key, required this.itemCount, required this.itemBuilder, this.mainAxisExtent = 288
   });
 
@@ -21,8 +21,8 @@ class TGridLayout extends StatelessWidget {
       gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
         crossAxisCount: 2,
         mainAxisExtent: mainAxisExtent,
-        mainAxisSpacing: TSizes.gridViewSpacing,
-        crossAxisSpacing: TSizes.gridViewSpacing,
+        mainAxisSpacing: GSizes.gridViewSpacing,
+        crossAxisSpacing: GSizes.gridViewSpacing,
       ),
       itemBuilder: itemBuilder,
     );
